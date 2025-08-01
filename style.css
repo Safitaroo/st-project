@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    justify-content:space-around;
+    align-items: center;
+}
+
+
+
+.main{
+    margin: 300px;
+    padding: 20px;
+    border: 5px solid black;
+    border-radius: 20px;
+    height: 800px;
+    width: 800px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-around ;
+    
+}
+.hr{
+    margin: 130px;
+    margin-top: 10px;
+    box-shadow: 0 0 10px rgba( 0, 0, 0, 0.2);
+    
+}
+
+img{
+    width: 200px;
+    height: 180px;
+    padding: 15px;
+    border-radius: 25px;
+}
+
+
+
+.box1{ 
+    border: 2px solid black;
+    border-radius: 20px;
+    height: 250px;
+    width: 230px;
+    margin-block-end: 100px;
+    text-align: center;
+    transition: filter 0.3s ease;
+    box-shadow: 0 0 10px rgba( 0, 0, 0, 0.2);
+    
+}
+
+
+.box2{
+    border: 2px solid black;
+    border-radius: 20px;
+    height: 250px;
+    width: 230px;
+    margin-block-end: 100px;
+    text-align: center;
+    transition: filter 0.3s ease;
+    box-shadow: 0 0 10px rgba( 0, 0, 0, 0.2);
+ 
+}
+
+.box3{
+    border: 2px solid black;
+    border-radius: 20px;
+    height: 250px;
+    width: 230px;
+    margin-block-end: 100px;
+    text-align: center;
+    transition: filter 0.3s ease;
+    box-shadow: 0 0 10px rgba( 0, 0, 0, 0.2);
+
+}
+
+
+ .box4{
+    border: 2px solid black;
+    border-radius: 20px;
+    height: 250px;
+    width: 230px;
+    margin-block-end: 100px;
+    text-align: center;
+    transition: filter 0.3s ease;
+    box-shadow: 0 0 10px rgba( 0, 0, 0, 0.2);
+    
+} 
+
+
+.box5{
+    border: 2px solid black;
+    border-radius: 20px;
+    height: 250px;
+    width: 230px;
+    margin-block-end: 100px;
+    text-align: center;
+    transition: filter 0.3s ease;
+    box-shadow: 0 0 10px rgba( 0, 0, 0, 0.2);
+}
+
+    
+.box6{
+    border: 2px solid black;
+    border-radius: 20px;
+    height: 250px;
+    width: 230px;
+    margin-block-end: 100px;
+    text-align: center;
+    transition: filter 0.3s ease;
+    box-shadow: 0 0 10px rgba( 0, 0, 0, 0.2);
+}
+
+.main:hover .box{
+    filter: blur(5px);
+}
+.main .box:hover{
+    filter: none;
+}
